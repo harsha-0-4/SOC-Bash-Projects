@@ -1,0 +1,8 @@
+Dec 28 22:10:01 kali sshd[1234]: Failed password for user1 from 192.168.1.10 port 4567 ssh2
+Dec 28 22:11:01 kali sshd[1235]: Accepted password for user2 from 192.168.1.20 port 4568 ssh2
+Dec 28 22:12:01 kali sshd[1236]: Failed password for admin from 192.168.1.10 port 4569 ssh2
+Dec 28 22:13:01 kali sshd[1237]: Failed password for root from 10.0.0.15 port 4570 ssh2
+Dec 29 10:10:01 kali sshd[2001]: Failed password for admin from 192.168.1.10 port 5001 ssh2
+Dec 29 10:11:01 kali sshd[2002]: Failed password for root from 192.168.1.10 port 5002 ssh2
+Dec 29 10:12:01 kali sshd[2003]: Failed password for user1 from 192.168.1.10 port 5003 ssh2
+Dec 29 10:13:01 kali sshd[2004]: Failed password for admin from 10.0.0.15 port 5004 ssh2
