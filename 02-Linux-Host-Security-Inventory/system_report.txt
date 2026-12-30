@@ -1,0 +1,79 @@
+==========================================
+       LINUX HOST SECURITY INVENTORY
+==========================================
+Report Generated: Wed Dec 30 10:52:22 AM EST 2026
+
+========== HOST INFORMATION ==========
+Hostname: kali
+Current User: kali
+Operating System: 
+PRETTY_NAME="Kali GNU/Linux Rolling"
+
+========== LOGGED-IN USERS ==========
+kali     seat0        2026-12-30 09:59 (:0)
+
+========== MEMORY USAGE =============
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       673Mi       793Mi        13Mi       659Mi       1.3Gi
+Swap:          953Mi       145Mi       808Mi
+
+========== CPU INFORMATION ==========
+CPU(s):                                  2
+Model name:                              Intel(R) Core(TM) Ultra 7 255U
+
+========== DISK USAGE ==========
+Filesystem      Size  Used Avail Use% Mounted on
+udev            883M     0  883M   0% /dev
+tmpfs           198M  968K  197M   1% /run
+/dev/sda1        79G   18G   57G  24% /
+tmpfs           986M  4.0K  986M   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           986M   24K  986M   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           198M  108K  198M   1% /run/user/1000
+
+========== DISK USAGE ALERTS ==========
+
+========== TOP 10 RUNNING PROCESSES ==========
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         666  2.2  8.0 507636 162808 tty7    Ssl+ 09:59   1:12 /usr/lib/xorg/Xorg :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+kali        2906  0.5  2.3 666368 47304 ?        Sl   10:01   0:17 /usr/bin/qterminal
+kali        1002  0.3  0.1 215380  3308 ?        Sl   09:59   0:11 /usr/bin/VBoxClient --draganddrop
+kali        1072  0.3  6.1 1119316 123500 ?      Sl   09:59   0:11 xfwm4
+kali       28149  0.3  0.8 305280 17500 ?        Sl   10:52   0:00 /usr/libexec/glycin-loaders/2+/glycin-svg --dbus-fd 22
+kali        1193  0.3  2.1 300704 43936 ?        Sl   09:59   0:09 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libcpugraph.so 13 27262988 cpugraph CPU Graph Graphical representation of the CPU load
+kali        1195  0.2  1.1 277060 22324 ?        Sl   09:59   0:09 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libgenmon.so 15 27262990 genmon Generic Monitor Show output of a command.
+root          55  0.2  0.0      0     0 ?        I    09:59   0:06 [kdamond.0]
+root         574  0.1  0.1 352936  2956 ?        Sl   09:59   0:03 /usr/bin/VBoxDRMClient
+kali        2935  0.0  0.2  13884  5952 pts/0    Ss   10:01   0:03 /usr/bin/zsh
+
+========== Running Services ==========
+  UNIT                           LOAD   ACTIVE SUB     DESCRIPTION
+  accounts-daemon.service        loaded active running Accounts Service
+  colord.service                 loaded active running Manage, Install and Generate Color Profiles
+  cron.service                   loaded active running Regular background program processing daemon
+  dbus.service                   loaded active running D-Bus System Message Bus
+  getty@tty1.service             loaded active running Getty on tty1
+  haveged.service                loaded active running Entropy Daemon based on the HAVEGE algorithm
+  lightdm.service                loaded active running Light Display Manager
+  ModemManager.service           loaded active running Modem Manager
+  NetworkManager.service         loaded active running Network Manager
+  polkit.service                 loaded active running Authorization Manager
+  rtkit-daemon.service           loaded active running RealtimeKit Scheduling Policy Service
+  systemd-journald.service       loaded active running Journal Service
+  systemd-logind.service         loaded active running User Login Management
+  systemd-udevd.service          loaded active running Rule-based Manager for Device Events and Files
+  systemd-userdbd.service        loaded active running User Database Manager
+  udisks2.service                loaded active running Disk Manager
+  upower.service                 loaded active running Daemon for power management
+  user@1000.service              loaded active running User Manager for UID 1000
+  virtualbox-guest-utils.service loaded active running Virtualbox guest utils
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+19 loaded units listed.
+
+========== LISTENING NETWORK PORTS ==========
+Netid State Recv-Q Send-Q Local Address:Port Peer Address:Port
