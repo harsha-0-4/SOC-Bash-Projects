@@ -34,13 +34,6 @@ sort |
 uniq -c | sort -nr
 
 
-echo ""
-echo "================================="
-echo "       ANALYSIS COMPLETE         "
-echo "================================="
-
-
-
 # Detect IPs exceeding the threshold
 
 THRESHOLD=4
@@ -55,4 +48,13 @@ awk '{print $11}' |
 sort |
 uniq -c |
 awk -v threshold="$THRESHOLD" '$1 > threshold {print "ALERT: " $2 " has " $1 " failed login attempts"}'
+
+
+
+echo ""
+echo "================================="
+echo "       ANALYSIS COMPLETE         "
+echo "================================="
+
+
 
