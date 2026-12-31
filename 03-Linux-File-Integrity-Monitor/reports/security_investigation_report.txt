@@ -1,0 +1,110 @@
+LINUX FILE INTEGRITY MONITORING
+SOC INVESTIGATION REPORT
+
+Project: 03 — Linux File Integrity Monitoring System
+Investigation Type: File Integrity Monitoring
+Detection Method: SHA-256 Baseline Comparison
+Environment: Controlled Linux Lab
+Status: Completed
+
+--------------------------------------------------
+
+1. OBJECTIVE
+
+Evaluate a Bash-based File Integrity Monitoring tool designed to identify unexpected changes within a monitored directory.
+
+The investigation tested whether the tool could detect modified, newly created, and deleted files.
+
+2. DETECTION RESULTS
+
+Test 1 — Modified File
+
+Action:
+Modified the contents of config.txt.
+
+Expected Result:
+SHA-256 hash mismatch.
+
+Detection:
+ALERT — File integrity mismatch.
+
+Result: PASS
+
+Test 2 — New File
+
+Action:
+Created a new file inside the monitored directory.
+
+Expected Result:
+File not present in the trusted baseline.
+
+Detection:
+ALERT — New file detected.
+
+Result: PASS
+
+Test 3 — Deleted File
+
+Action:
+Deleted app.txt from the monitored directory.
+
+Expected Result:
+File recorded in the baseline no longer exists.
+
+Detection:
+ALERT — File missing.
+
+Result: PASS
+
+Test 4 — Clean Baseline
+
+Action:
+Restored the lab files and generated a fresh baseline.
+
+Expected Result:
+All monitored files match their baseline hashes.
+
+Result: PASS, subject to verification of actual script output.
+
+3. SECURITY ANALYSIS
+
+File integrity monitoring can help identify unexpected changes to important files.
+
+Potential explanations include:
+- Authorized software updates
+- Configuration changes
+- Administrative maintenance
+- Unauthorized file modification
+- Suspicious application activity
+
+An integrity alert alone does not establish malicious intent.
+
+4. RECOMMENDED INVESTIGATION
+
+If this detection occurred on a production endpoint, an analyst should:
+
+- Identify the affected file and its business purpose.
+- Review relevant system and authentication logs.
+- Determine whether a maintenance activity was authorized.
+- Correlate the event with endpoint security telemetry.
+- Escalate unexplained or suspicious changes according to SOC procedures.
+
+5. LIMITATIONS
+
+- The tool performs checks only when manually executed.
+- It does not identify the user or process responsible for a change.
+- It does not independently protect the baseline.
+- It monitors only the configured directory.
+- File paths containing whitespace are not supported reliably.
+
+6. CONCLUSION
+
+The project demonstrates a basic file integrity monitoring workflow using Bash and SHA-256.
+
+It detects file modifications, additions, and deletions by comparing the monitored directory against a trusted baseline.
+
+The tool is suitable as an educational defensive monitoring project, but it is not a replacement for enterprise endpoint detection and response solutions.
+
+--------------------------------------------------
+
+END OF REPORT

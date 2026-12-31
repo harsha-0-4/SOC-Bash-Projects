@@ -1,0 +1,3 @@
+fa36b31b5af9d1c634c36e21fafae283a1b2adcc9e68b0f0e288ba36ce4549ea  monitored_files/test_file.txt
+dfbab99dd5af0b7b38989b6a068756d07256c30bbb728a5feaf102e291f8d428  monitored_files/config.txt
+cbe75f5dbe451b2af1b8b8f177402ce7a2bad4f286aba66ad430062e61af67c1  monitored_files/app.txt
